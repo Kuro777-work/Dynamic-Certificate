@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Certificate Generator</title>
+
+    <!-- html2pdf library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2 id="heading">Generate Certificate</h2>
+
+    <!-- FORM -->
+    <div class="container">
+        <form id="form">
+
+            <label for="fname">Full Name:</label>
+           <input type="text" id="fname" placeholder="Enter Full Name" required autocomplete="off" />
+
+            <label for="rollno">Roll Number:</label>
+          <input type="text" id="rollno" placeholder="Enter Roll Number" required autocomplete="off" />
+            <label for="course">Course:</label>
+            <input type="text" id="course" placeholder="Enter Course Name" required autocomplete="off" />
+
+            <label for="instructorInput">Instructor:</label>
+            <input type="text" id="instructorInput" placeholder="Enter Instructor Name" required autocomplete="off" />
+
+            <input type="submit" value="Generate Certificate" id="submit">
+
+        </form>
+    </div>
+
+
+    <!-- CERTIFICATE -->
+    <div class="certificate" id="certificate">
+
+        <h1>Certificate of Completion</h1>
+
+        <p>This certificate is proudly presented to</p>
+
+        <h2 id="userName"></h2>
+
+        <p id="rollNumber"></p>
+
+        <p>
+            For successfully completing the course
+        </p>
+
+        <h3 id="courseName"></h3>
+
+        <div class="details">
+            <div>
+                <p>Instructor</p>
+                <div class="line"></div>
+                <p id="instructorName"></p>
+            </div>
+            <div>
+                <p>Date</p>
+                <div class="line"></div>
+                <p id="date"></p>
+            </div>
+        </div>
+
+
+    </div>
+    <button id="pdf">Download Certificate</button>
+
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
